@@ -53,8 +53,9 @@ h2{font:700 clamp(2rem,3vw,3rem)/1.4 var(--serif);letter-spacing:.07em}
 .subtitle,.aside{font-size:1.03rem;color:var(--dim);text-align:center;margin-top:12px;letter-spacing:.04em}
 .friends{padding:43px 0 79px;max-width:1152px}.cast{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.2%;margin:42px 0 26px}
 .card{border-radius:50% 50% 12px 12px / 38% 38% 10px 10px;border:1px solid #d5b778b8;position:relative;isolation:isolate;overflow:hidden;aspect-ratio:.758;width:100%;display:flex;justify-content:end;align-items:center;flex-direction:column;padding:0 0 7.7%;color:#ffe5ae}
-.card img,.card:before,.card:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;content:'';border-radius:inherit}
-.card img{object-position:50% 50%;z-index:-2;transition:transform .7s}
+.card img,.card:before,.card:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.card:before,.card:after{content:''}
+.card img{object-position:50% 50%;display:block;transition:transform .7s}
 .card:before{background:linear-gradient(transparent 39%,#07132120 53%,#07121df5 88%)}.card:after{inset:6px;width:auto;height:auto;border:1px solid #ffeeaf61}
 .card:hover{transform:translateY(-5px);border-color:#ffdb98;box-shadow:0 0 36px #be883221}.card:hover img{transform:scale(1.045)}
 .card strong{font:800 clamp(1.18rem,2.05vw,1.85rem)/1.45 var(--serif);letter-spacing:.08em;color:var(--w)}
