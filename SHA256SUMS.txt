@@ -1,0 +1,2 @@
+8a7bbf1ec1ac9c9dc763ad95b1a9803c2423acfdc406d903347cb00010f399e3  HamiYou-7.0-macOS-Universal.zip
+303549cfa61a735e0f1184647a8a60027a9291edae06693689559ccb4e2fe0d6  HamiYou-7.0.1-Windows-x64-Test.zip
